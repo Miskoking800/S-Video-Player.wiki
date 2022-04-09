@@ -37,3 +37,10 @@ paste this code:
 
 ---------------------------------
 Enjoy !
+
+---------------------------------
+If you want to add fullscreen add to your file where you want to insert video button with attribute:
+
+onclick="openFullscreen()"
+
+
