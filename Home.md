@@ -6,7 +6,7 @@ add link property href to https://raw.githubusercontent.com/Miskoking800/S-Video
 
 and script src to https://raw.githubusercontent.com/Miskoking800/S-Video-Player/main/s_v_player_style.js,
 
-and script src to your file where you want to insert video: https://raw.githubusercontent.com/Miskoking800/S-Video-Player/main/s_v_player_style_main.css
+and script src to your file where you want to insert video: https://raw.githubusercontent.com/Miskoking800/S-Video-Player/main/s_v_player_script_main.js
 
 add this code:
 
