@@ -27,7 +27,7 @@ add this code:
 ----------------------------------------------------------------------------------------
 If it not work,
 
-and this code:
+add this code:
 -
 
 <style>
