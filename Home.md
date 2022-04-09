@@ -28,8 +28,8 @@ add this code:
 If it not work,
 
 and this code:
+-
 
-``
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300&family=Raleway:ital,wght@0,100;0,200;0,300;0,700;1,400;1,500&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400;1,900&display=swap');
 
@@ -178,6 +178,7 @@ and this code:
 
 -----------------------------------------------------------------------------------------
 and this:
+-
 
 <script>
   const progress = document.getElementById("progress");
@@ -211,6 +212,7 @@ video.addEventListener("play", progressLoop);
 open your file where you want to insert video,
 paste this code:
 
+-
 
 <iframe id="iframe" width="1042" height="586" src="yourfilename" title="Shark video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
